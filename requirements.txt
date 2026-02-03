@@ -1,0 +1,17 @@
+# LangChain
+langchain
+langchain-community
+langchain-text-splitters
+
+#Sccrapping
+beautifulsoup4
+requests
+
+# Embeddings
+sentence-transformers
+
+# vecotor stores
+pinecone
+pinecone-client
+
+python-dotenv
